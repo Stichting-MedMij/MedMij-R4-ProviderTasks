@@ -39,7 +39,7 @@ Usage: #definition
       * type = #date
       * documentation = "The client SHALL be able to retrieve only those Tasks changed since a given point in time, to support incremental refresh of the task list, e.g. `_lastUpdated=ge2025-11-14T14:58:33+00:00`. The prefixes `ge`, `gt`, `le` and `lt` SHALL be supported; an upper and lower bound MAY be combined to restrict the period."
     * searchParam[+]
-      * name = "digitalActivity"
+      * name = "digital-activity"
       * definition = "http://medmij.nl/fhir/SearchParameter/Task-digitalActivity"
       * type = #reference
       * documentation = "Custom search parameter targeting the `ext-Task.DigitalActivity` extension, which enables `_include=Task:digital-activity`."
@@ -178,7 +178,7 @@ Usage: #definition
       * type = #date
       * documentation = "The server SHALL support returning only those Tasks changed since a given point in time, to support incremental refresh of the task list, e.g. `_lastUpdated=ge2025-11-14T14:58:33+00:00`. The prefixes `ge`, `gt`, `le` and `lt` SHALL be supported, including two `_lastUpdated` parameters that together bound the period."
     * searchParam[+]
-      * name = "digitalActivity"
+      * name = "digital-activity"
       * definition = "http://medmij.nl/fhir/SearchParameter/Task-digitalActivity"
       * type = #reference
       * documentation = "Custom search parameter targeting the `ext-Task.DigitalActivity` extension, which enables `_include=Task:digital-activity`."
