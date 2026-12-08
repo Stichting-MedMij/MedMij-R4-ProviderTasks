@@ -1,9 +1,9 @@
-Instance: pt-Task-digitalActivity
+Instance: pt-Task-digital-activity
 InstanceOf: SearchParameter
 Usage: #definition
 * insert DefaultNarrativeInstance
-* url = "http://medmij.nl/fhir/SearchParameter/Task-digitalActivity"
-* name = "PtTaskDigitalActivity"
+* url = "http://medmij.nl/fhir/SearchParameter/Task-digital-activity"
+* name = "Task_DigitalActivity"
 * status = #draft
 * experimental = false
 * date = "2026-07-13"
