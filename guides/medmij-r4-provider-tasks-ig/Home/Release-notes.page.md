@@ -27,6 +27,8 @@
 | Functional Design| The references to Koppeltaal have been removed. There is no longer any dependency on Koppeltaal | [TOOLBOX1-1114](https://medmij.atlassian.net/jira/browse/TOOLBOX1-1114) |
 
 | Test material | 2 Additional resources added for Tom van Duinen with invalid values for meta.tag.system and meta.tag.value | [TOOLBOX1-977](https://medmij.atlassian.net/jira/browse/TOOLBOX1-977) |
+| Technical design | Fhir PUT removed from spec | [TOOLBOX1-1200](https://medmij.atlassian.net/browse/TOOLBOX1-1200) |
+
 ## 1.0.0-alpha.1
 
 Initial version, intended for a Proof of Concept (PoC).

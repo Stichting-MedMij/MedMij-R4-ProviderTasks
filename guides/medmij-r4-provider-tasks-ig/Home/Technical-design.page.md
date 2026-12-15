@@ -210,7 +210,7 @@ After the patient interacted with the activity, the module system updates task p
 PATCH [base]/Task/[id]
 ```
 
-Both the module system (client) and the XIS (server) SHALL support the FHIR PATCH interaction to update specific elements of an existing Task (for example, `Task.status`). The XIS SHALL also support full updates (PUT). PATCH is defined in the [FHIR RESTful API specification](https://hl7.org/fhir/R4/http.html#patch).
+Both the module system (client) and the XIS (server) SHALL support the FHIR PATCH interaction to update specific elements of an existing Task (for example, `Task.status`). PATCH is defined in the [FHIR RESTful API specification](https://hl7.org/fhir/R4/http.html#patch).
 
 **JSON Patch**
 

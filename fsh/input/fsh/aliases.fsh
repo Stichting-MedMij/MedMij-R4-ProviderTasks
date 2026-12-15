@@ -8,3 +8,4 @@ Alias: $client-id = http://medmij.nl/fhir/StructureDefinition/ext-Endpoint.Clien
 Alias: $pt-digital-activity = http://medmij.nl/fhir/StructureDefinition/ext-Task.DigitalActivity
 Alias: $pt-endpoint = http://medmij.nl/fhir/StructureDefinition/ext-DigitalActivity.Endpoint
 Alias: $DataServiceCodeSystemURL = http://medmij.nl/fhir/CodeSystem/DataService
+Alias: $task-requested-period = http://hl7.org/fhir/5.0/StructureDefinition/extension-Task.requestedPeriod

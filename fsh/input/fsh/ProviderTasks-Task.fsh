@@ -27,7 +27,13 @@ Description: "Patient-specific task that tells a patient what to do as part of a
   * ^definition = "A link to the ActivityDefinition that defines the launchable eHealth activity (i.e., what module/content should be launched or performed) associated with this Task."
   * ^alias = "DigitaleActiviteit"
   * ^comment = "FHIR R4 offers `Task.instantiatesCanonical` for this link, but that element holds a canonical (a URL of a definition) rather than a literal reference to an ActivityDefinition instance, which means the reference cannot be used as the basis for chained search. This extension holds a literal `Reference(pt-DigitalActivity)` instead, which the custom SearchParameter `digital-activity` targets so that Tasks can be searched by their digital activity and retrieved together with it using `_include`. `Task.instantiatesCanonical` is not used in Provider Tasks: receivers of a Task can ignore any value in it and should look for the digital activity in this extension."
-* identifier 1..
+* extension contains $task-requested-period named requestedPeriod 0..1
+* extension[requestedPeriod]
+  * ^short = "RequestedPeriod"
+  * ^definition = "Time window in which the task should be performed (start/end), if applicable."
+  * ^alias = "Periode"
+  * ^comment = "FHIR R4 has no general element for the period in which a Task should be performed. `Task.restriction.period` is intended only for Tasks that seek fulfillment of a Request in `Task.focus`, while Provider Tasks also contains one-off Tasks without `Task.focus`. This extension represents `Task.requestedPeriod` from FHIR R5, which is unchanged in the FHIR R6 ballot, and maps one-to-one onto that element on migration. The actual start and end of execution are recorded in `Task.executionPeriod`, in line with its meaning in FHIR R4."
+identifier 1..
   * ^short = "Identifier"
   * ^definition = "Business identifier for this patient task."
   * ^alias = "Identificatie"
@@ -48,10 +54,12 @@ Description: "Patient-specific task that tells a patient what to do as part of a
 * description
   * ^definition = "A free-text description of what is to be performed. Implementers should ensure the text is readable on mobile applications."
   * ^alias = "Omschrijving"
+/*
 * executionPeriod
   * ^short = "ExecutionPeriod"
   * ^definition = "Time window in which the task should be performed (start/end), if applicable."
   * ^alias = "Periode"
+*/
 * authoredOn
   * ^short = "AuthoredOn"
   * ^definition = "The date and time this task was created."
@@ -99,7 +107,7 @@ Title: "Dataset Aanbiedertaken MedMij 1.0.0-alpha.2 20260511"
 * status -> "pt-dataelement-4" "Status"
 * priority -> "pt-dataelement-5" "Priority"
 * description -> "pt-dataelement-6" "Description"
-* executionPeriod -> "pt-dataelement-7" "ExecutionPeriod"
+* extension[$task-requested-period] -> "pt-dataelement-7" "RequestedPeriod"
 * authoredOn -> "pt-dataelement-34" "AuthoredOn"
 * lastModified -> "pt-dataelement-35" "LastModified"
 * requester -> "pt-dataelement-8" "Requester"
