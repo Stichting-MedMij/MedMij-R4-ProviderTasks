@@ -12,10 +12,6 @@
       "http://medmij.nl/fhir/StructureDefinition/pt-Task"
     ]
   },
-  "text": {
-    "status": "empty",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
-  },
   "extension": [
     {
       "url": "http://medmij.nl/fhir/StructureDefinition/ext-Task.DigitalActivity",
@@ -23,8 +19,19 @@
         "reference": "ActivityDefinition/ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot",
         "type": "ActivityDefinition"
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Task.requestedPeriod",
+      "valuePeriod": {
+        "start": "2025-12-26",
+        "end": "2025-12-26"
+      }
     }
   ],
+  "text": {
+    "status": "empty",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
+  },
   "basedOn": [
     {
       "reference": "ServiceRequest/ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot",
@@ -47,10 +54,6 @@
   "for": {
     "reference": "Patient/ProviderTasks-Patient-De-Groot",
     "display": "Koos de Groot"
-  },
-  "executionPeriod": {
-    "start": "2025-12-26",
-    "end": "2025-12-26"
   },
   "authoredOn": "2025-12-19T09:45:00+01:00",
   "lastModified": "2025-12-22T07:10:00+01:00",

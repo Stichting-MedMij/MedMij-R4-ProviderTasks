@@ -12,10 +12,6 @@
       "http://medmij.nl/fhir/StructureDefinition/pt-Task"
     ]
   },
-  "text": {
-    "status": "empty",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
-  },
   "extension": [
     {
       "url": "http://medmij.nl/fhir/StructureDefinition/ext-Task.DigitalActivity",
@@ -23,8 +19,19 @@
         "reference": "ActivityDefinition/ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk",
         "type": "ActivityDefinition"
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Task.requestedPeriod",
+      "valuePeriod": {
+        "start": "2026-01-08",
+        "end": "2026-01-08"
+      }
     }
   ],
+  "text": {
+    "status": "empty",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
+  },
   "basedOn": [
     {
       "reference": "ServiceRequest/ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk",
@@ -47,10 +54,6 @@
   },
   "focus": {
     "reference": "ServiceRequest/ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk"
-  },
-  "executionPeriod": {
-    "start": "2026-01-08",
-    "end": "2026-01-08"
   },
   "authoredOn": "2026-01-02T14:15:00+01:00",
   "lastModified": "2026-01-05T07:20:00+01:00",
