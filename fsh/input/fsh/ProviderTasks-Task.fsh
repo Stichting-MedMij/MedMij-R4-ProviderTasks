@@ -33,7 +33,7 @@ Description: "Patient-specific task that tells a patient what to do as part of a
   * ^definition = "Time window in which the task should be performed (start/end), if applicable."
   * ^alias = "Periode"
   * ^comment = "FHIR R4 has no general element for the period in which a Task should be performed. `Task.restriction.period` is intended only for Tasks that seek fulfillment of a Request in `Task.focus`, while Provider Tasks also contains one-off Tasks without `Task.focus`. This extension represents `Task.requestedPeriod` from FHIR R5, which is unchanged in the FHIR R6 ballot, and maps one-to-one onto that element on migration. The actual start and end of execution are recorded in `Task.executionPeriod`, in line with its meaning in FHIR R4."
-identifier 1..
+* identifier 1..
   * ^short = "Identifier"
   * ^definition = "Business identifier for this patient task."
   * ^alias = "Identificatie"

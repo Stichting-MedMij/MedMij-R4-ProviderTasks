@@ -185,7 +185,7 @@ Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
 * extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+  * type = "ActivityDefinition"
 * extension[requestedPeriod].valuePeriod
   * start = "2025-12-24T08:00:00+01:00"
   * end = "2025-12-24T23:59:00+01:00"
