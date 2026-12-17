@@ -234,9 +234,9 @@
         ]
       },
       {
-        "id": "pt-lm-Task.ExecutionPeriod",
-        "path": "pt-lm-Task.ExecutionPeriod",
-        "short": "Execution period",
+        "id": "pt-lm-Task.RequestedPeriod",
+        "path": "pt-lm-Task.RequestedPeriod",
+        "short": "Requested period",
         "definition": "Time window in which the task should be performed (start/end), if applicable.",
         "alias": [
           "Periode"
@@ -252,7 +252,7 @@
           {
             "identity": "pt-dataset-100-alpha1-20260511",
             "map": "pt-dataelement-7",
-            "comment": "ExecutionPeriod"
+            "comment": "RequestedPeriod"
           }
         ]
       },

@@ -65,10 +65,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22T08:00:00+01:00"
+  * end = "2025-12-22T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-1"
@@ -79,9 +80,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [completed]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22T08:00:00+01:00"
   * end = "2025-12-22T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T08:47:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -92,10 +95,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22T18:00:00+01:00"
+  * end = "2025-12-22T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-2"
@@ -106,9 +110,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [completed]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22T18:00:00+01:00"
   * end = "2025-12-22T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T18:12:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -119,10 +125,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-23T08:00:00+01:00"
+  * end = "2025-12-23T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-3"
@@ -133,9 +140,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [completed]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-23T08:00:00+01:00"
   * end = "2025-12-23T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-23T08:23:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -146,10 +155,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-23T18:00:00+01:00"
+  * end = "2025-12-23T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-4"
@@ -160,23 +170,25 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [cancelled]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-23T18:00:00+01:00"
   * end = "2025-12-23T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-23T17:05:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
 * owner = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
-
 Instance: ProviderTasks-Task-Glucosemeting-5-Van-Duinen
 InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-24T08:00:00+01:00"
+  * end = "2025-12-24T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-5"
@@ -187,9 +199,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [failed]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-24T08:00:00+01:00"
   * end = "2025-12-24T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -200,10 +214,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-24T18:00:00+01:00"
+  * end = "2025-12-24T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-6"
@@ -214,9 +229,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [rejected]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-24T18:00:00+01:00"
   * end = "2025-12-24T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -227,10 +244,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-25T08:00:00+01:00"
+  * end = "2025-12-25T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-7"
@@ -241,9 +259,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [requested]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-25T08:00:00+01:00"
   * end = "2025-12-25T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -254,10 +274,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-25T18:00:00+01:00"
+  * end = "2025-12-25T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-8"
@@ -268,9 +289,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [received]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-25T18:00:00+01:00"
   * end = "2025-12-25T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -281,10 +304,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-26T08:00:00+01:00"
+  * end = "2025-12-26T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-9"
@@ -295,9 +319,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [ready]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-26T08:00:00+01:00"
   * end = "2025-12-26T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -308,10 +334,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-26T18:00:00+01:00"
+  * end = "2025-12-26T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-10"
@@ -322,9 +349,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [in-progress]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-26T18:00:00+01:00"
   * end = "2025-12-26T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -335,10 +364,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-27T08:00:00+01:00"
+  * end = "2025-12-27T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-11"
@@ -349,9 +379,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [in-progress]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-27T08:00:00+01:00"
   * end = "2025-12-27T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -362,10 +394,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-27T18:00:00+01:00"
+  * end = "2025-12-27T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-12"
@@ -376,9 +409,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [in-progress]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-27T18:00:00+01:00"
   * end = "2025-12-27T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -389,10 +424,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-28T08:00:00+01:00"
+  * end = "2025-12-28T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-13"
@@ -403,9 +439,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [accepted]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-28T08:00:00+01:00"
   * end = "2025-12-28T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -416,10 +454,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-28T18:00:00+01:00"
+  * end = "2025-12-28T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-14"
@@ -428,10 +467,13 @@ Usage: #example
 * intent = #order
 * priority = #routine
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [on-hold]"
+* focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-28T18:00:00+01:00"
   * end = "2025-12-28T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -442,10 +484,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-29T08:00:00+01:00"
+  * end = "2025-12-29T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-15"
@@ -456,9 +499,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [draft]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-29T08:00:00+01:00"
   * end = "2025-12-29T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -469,10 +514,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-29T18:00:00+01:00"
+  * end = "2025-12-29T23:59:00+01:00"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Glucose-16"
@@ -483,9 +529,11 @@ Usage: #example
 * description = "Deze meting helpt om inzicht te krijgen in de bloedsuikerspiegel. [entered-in-error]"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Glucosemeting-Van-Duinen)
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-29T18:00:00+01:00"
   * end = "2025-12-29T23:59:00+01:00"
+*/
 * authoredOn = "2025-12-19T11:20:00+01:00"
 * lastModified = "2025-12-22T07:03:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -515,10 +563,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Diabetes-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Diabetes-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Informatie-diabetes-12345"
@@ -528,9 +577,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees wat diabetes type 2 is en wat je zelf kunt doen"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T11:35:00+01:00"
 * lastModified = "2025-12-23T09:34:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -559,10 +610,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Gezonder-Leven-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Gezonder-Leven-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Informatie-Gezonderleven-6789"
@@ -572,9 +624,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees tips voor een gezonder leven: voeding, bewegen en volhouden [1]"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-20T09:15:00+01:00"
 * lastModified = "2025-12-24T08:40:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -585,10 +639,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Gezonder-Leven-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Gezonder-Leven-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Informatie-Gezonderleven-6789"
@@ -598,9 +653,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees tips voor een gezonder leven: voeding, bewegen en volhouden [2]"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-20T09:15:00+01:00"
 * lastModified = "2025-12-24T08:40:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -631,10 +688,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Vragenlijst-Woonsituatie-9642"
@@ -644,9 +702,11 @@ Usage: #example
 * priority = #routine
 * description = "Beantwoord deze vragen over je woon/leefsituatie"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T11:40:00+01:00"
 * lastModified = "2025-12-23T18:45:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -657,10 +717,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-22"
+  * end = "2026-01-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Vragenlijst-Woonsituatie-9643"
@@ -670,9 +731,11 @@ Usage: #example
 * priority = #routine
 * description = "Beantwoord deze vragen over je woon/leefsituatie"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-22"
   * end = "2026-01-28"
+*/
 * authoredOn = "2025-12-19T11:40:00+01:00"
 * lastModified = "2025-12-23T18:45:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"
@@ -684,10 +747,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-02-22"
+  * end = "2026-02-28"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
   * value = "TASK-Vragenlijst-Woonsituatie-9644"
@@ -697,9 +761,11 @@ Usage: #example
 * priority = #routine
 * description = "Beantwoord deze vragen over je woon/leefsituatie"
 * for = Reference(ProviderTasks-Patient-Van-Duinen) "Tom van Duinen"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-02-22"
   * end = "2026-02-28"
+*/
 * authoredOn = "2025-12-19T11:40:00+01:00"
 * lastModified = "2025-12-23T18:45:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Haard) "A. de Haard, Huisarts"

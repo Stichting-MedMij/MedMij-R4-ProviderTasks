@@ -12,10 +12,6 @@
       "http://medmij.nl/fhir/StructureDefinition/pt-Task"
     ]
   },
-  "text": {
-    "status": "empty",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
-  },
   "extension": [
     {
       "url": "http://medmij.nl/fhir/StructureDefinition/ext-Task.DigitalActivity",
@@ -23,8 +19,19 @@
         "reference": "ActivityDefinition/ProviderTasks-ActivityDefinition-Glucosemeting-Van-Duinen",
         "type": "ActivityDefinition"
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Task.requestedPeriod",
+      "valuePeriod": {
+        "start": "2025-12-26T18:00:00+01:00",
+        "end": "2025-12-26T23:59:00+01:00"
+      }
     }
   ],
+  "text": {
+    "status": "empty",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
+  },
   "identifier": [
     {
       "system": "http://medrie.nl/taskIdentifier",
@@ -47,10 +54,6 @@
   "for": {
     "reference": "Patient/ProviderTasks-Patient-Van-Duinen",
     "display": "Tom van Duinen"
-  },
-  "executionPeriod": {
-    "start": "2025-12-26T18:00:00+01:00",
-    "end": "2025-12-26T23:59:00+01:00"
   },
   "authoredOn": "2025-12-19T11:20:00+01:00",
   "lastModified": "2025-12-22T07:03:00+01:00",

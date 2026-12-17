@@ -63,10 +63,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-22"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -77,9 +78,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-22"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -90,10 +93,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-22"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -104,9 +108,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-22"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -117,10 +123,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-23"
+  * end = "2025-12-23"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -131,9 +138,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-23"
   * end = "2025-12-23"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -144,10 +153,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-23"
+  * end = "2025-12-23"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -158,9 +168,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-23"
   * end = "2025-12-23"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -171,10 +183,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-24"
+  * end = "2025-12-24"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -185,9 +198,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-24"
   * end = "2025-12-24"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -198,10 +213,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-24"
+  * end = "2025-12-24"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -212,9 +228,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-24"
   * end = "2025-12-24"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -225,10 +243,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-25"
+  * end = "2025-12-25"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -239,9 +258,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-25"
   * end = "2025-12-25"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -252,10 +273,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-25"
+  * end = "2025-12-25"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -266,9 +288,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-25"
   * end = "2025-12-25"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -279,10 +303,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-26"
+  * end = "2025-12-26"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -293,9 +318,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-26"
   * end = "2025-12-26"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -306,10 +333,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-26"
+  * end = "2025-12-26"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -320,9 +348,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-26"
   * end = "2025-12-26"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -333,10 +363,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-27"
+  * end = "2025-12-27"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -347,9 +378,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-27"
   * end = "2025-12-27"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -360,10 +393,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-27"
+  * end = "2025-12-27"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -374,9 +408,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-27"
   * end = "2025-12-27"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -387,10 +423,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-28"
+  * end = "2025-12-28"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -401,9 +438,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-28"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -414,10 +453,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Bloeddrukmeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-28"
+  * end = "2025-12-28"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -428,9 +468,11 @@ Usage: #example
 * description = "Je meet de bloeddruk om te controleren hoe goed het hart en de bloedvaten werken."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Bloeddrukmeting-De-Groot)
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-28"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T09:45:00+01:00"
 * lastModified = "2025-12-22T07:10:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -459,10 +501,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Cholesterol-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Cholesterol-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -472,9 +515,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees wat cholesterol is, welke risico’s erbij horen en wat je kunt doen met leefstijl en/of medicijnen."
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T09:50:00+01:00"
 * lastModified = "2025-12-23T08:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -504,10 +549,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Thuismeting-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Thuismeting-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -517,9 +563,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees deze informatie over hoe je thuis je bloeddruk kan meten."
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-20T10:05:00+01:00"
 * lastModified = "2025-12-24T07:35:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
@@ -549,10 +597,11 @@ InstanceOf: http://medmij.nl/fhir/StructureDefinition/pt-Task
 Usage: #example
 * meta.tag[dataService] = $DataServiceCodeSystemURL#urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Uw-Situatie-De-Groot)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Uw-Situatie-De-Groot)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2025-12-22"
+  * end = "2025-12-28"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-CVRM-De-Groot) "Digitale zorgmodule CVRM"
 * identifier
   * system = "http://medrie.nl/taskIdentifier"
@@ -562,9 +611,11 @@ Usage: #example
 * priority = #routine
 * description = "Beantwoord deze vragen over jouw situatie rondom hart- en vaatziekten."
 * for = Reference(ProviderTasks-Patient-De-Groot) "Koos de Groot"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2025-12-22"
   * end = "2025-12-28"
+*/
 * authoredOn = "2025-12-19T09:55:00+01:00"
 * lastModified = "2025-12-24T20:15:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-De-Jong) "L. de Jong, Huisarts"
