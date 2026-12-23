@@ -65,10 +65,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-05"
+  * end = "2026-01-05"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -79,9 +80,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-05"
   * end = "2026-01-05"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -94,10 +97,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-06"
+  * end = "2026-01-06"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -108,9 +112,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-06"
   * end = "2026-01-06"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -123,10 +129,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-07"
+  * end = "2026-01-07"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -137,9 +144,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-07"
   * end = "2026-01-07"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -152,10 +161,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-08"
+  * end = "2026-01-08"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -166,9 +176,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-08"
   * end = "2026-01-08"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -181,10 +193,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-09"
+  * end = "2026-01-09"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -195,9 +208,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-09"
   * end = "2026-01-09"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -210,10 +225,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-10"
+  * end = "2026-01-10"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -224,9 +240,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-10"
   * end = "2026-01-10"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -239,10 +257,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Saturatiemeting-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-11"
+  * end = "2026-01-11"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -253,9 +272,11 @@ Usage: #example
 * description = "Je meet saturatie om te kijken hoeveel zuurstof er in je bloed zit. Dit zegt iets over hoe goed je longen en bloedsomloop functioneren."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
 * focus = Reference(ProviderTasks-ServiceRequest-Execution-Saturatiemeting-Van-Dijk)
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-11"
   * end = "2026-01-11"
+*/
 * authoredOn = "2026-01-02T14:15:00+01:00"
 * lastModified = "2026-01-05T07:20:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -288,10 +309,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Leven-COPD-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Informatie-Leven-COPD-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-05"
+  * end = "2026-01-11"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -301,9 +323,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees de praktische tips om met COPD te leven."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-05"
   * end = "2026-01-11"
+*/
 * authoredOn = "2026-01-02T14:20:00+01:00"
 * lastModified = "2026-01-05T09:05:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -335,10 +359,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Inhalatiemedicatie-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Inhalatiemedicatie-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-05"
+  * end = "2026-01-11"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -348,9 +373,11 @@ Usage: #example
 * priority = #routine
 * description = "Lees hoe je inhalatiemedicatie thuis goed gebruikt."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-05"
   * end = "2026-01-11"
+*/
 * authoredOn = "2026-01-02T14:22:00+01:00"
 * lastModified = "2026-01-05T07:25:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, huisarts"
@@ -383,10 +410,11 @@ Usage: #example
   * system = "http://medmij.nl/fhir/CodeSystem/DataService"
   * code = #urn:oid:2.16.528.1.1023.5.7
 * insert DefaultNarrativeInstance
-* extension
-  * url = $pt-digital-activity
-  * valueReference = Reference(ProviderTasks-ActivityDefinition-Wat-Bereiken-Van-Dijk)
-    * type = "ActivityDefinition"
+* extension[digitalActivity].valueReference = Reference(ProviderTasks-ActivityDefinition-Wat-Bereiken-Van-Dijk)
+  * type = "ActivityDefinition"
+* extension[requestedPeriod].valuePeriod
+  * start = "2026-01-05"
+  * end = "2026-01-11"
 * basedOn = Reference(ProviderTasks-ServiceRequest-DigitalGroup-COPD-Van-Dijk) "Digitale zorgmodule COPD"
 * identifier
   * system = "https://hinq.zno.com/taskIdentifier"
@@ -396,9 +424,11 @@ Usage: #example
 * priority = #routine
 * description = "Beantwoord deze vragen over wat je belangrijk vindt en wat je wilt bereiken met je behandeling of begeleiding."
 * for = Reference(ProviderTasks-Patient-Van-Dijk) "Sanne van Dijk"
+/* Tijdvenster verplaatst naar extension[requestedPeriod]; executionPeriod heeft weer de R4-betekenis (werkelijke uitvoering).
 * executionPeriod
   * start = "2026-01-05"
   * end = "2026-01-11"
+*/
 * authoredOn = "2026-01-03T09:10:00+01:00"
 * lastModified = "2026-01-05T18:30:00+01:00"
 * requester = Reference(ProviderTasks-PractitionerRole-Van-Rijn) "M. van Rijn, Huisarts"

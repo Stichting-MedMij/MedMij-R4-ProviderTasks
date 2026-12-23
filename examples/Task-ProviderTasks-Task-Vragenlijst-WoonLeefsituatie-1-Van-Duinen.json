@@ -1,0 +1,65 @@
+{
+  "resourceType": "Task",
+  "id": "ProviderTasks-Task-Vragenlijst-WoonLeefsituatie-1-Van-Duinen",
+  "meta": {
+    "tag": [
+      {
+        "code": "urn:oid:2.16.528.1.1023.5.7",
+        "system": "http://medmij.nl/fhir/CodeSystem/DataService"
+      }
+    ],
+    "profile": [
+      "http://medmij.nl/fhir/StructureDefinition/pt-Task"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://medmij.nl/fhir/StructureDefinition/ext-Task.DigitalActivity",
+      "valueReference": {
+        "reference": "ActivityDefinition/ProviderTasks-ActivityDefinition-Woonleefsituatie-Van-Duinen",
+        "type": "ActivityDefinition"
+      }
+    },
+    {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Task.requestedPeriod",
+      "valuePeriod": {
+        "start": "2026-01-22",
+        "end": "2026-01-28"
+      }
+    }
+  ],
+  "text": {
+    "status": "empty",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">No human-readable text provided in this case.</div>"
+  },
+  "identifier": [
+    {
+      "system": "http://medrie.nl/taskIdentifier",
+      "value": "TASK-Vragenlijst-Woonsituatie-9643"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/ProviderTasks-ServiceRequest-DigitalGroup-Diabetes-Van-Duinen",
+      "display": "Digitale zorgmodule Diabetes"
+    }
+  ],
+  "status": "requested",
+  "intent": "order",
+  "priority": "routine",
+  "description": "Beantwoord deze vragen over je woon/leefsituatie",
+  "for": {
+    "reference": "Patient/ProviderTasks-Patient-Van-Duinen",
+    "display": "Tom van Duinen"
+  },
+  "authoredOn": "2025-12-19T11:40:00+01:00",
+  "lastModified": "2025-12-23T18:45:00+01:00",
+  "requester": {
+    "reference": "PractitionerRole/ProviderTasks-PractitionerRole-De-Haard",
+    "display": "A. de Haard, Huisarts"
+  },
+  "owner": {
+    "reference": "Patient/ProviderTasks-Patient-Van-Duinen",
+    "display": "Tom van Duinen"
+  }
+}
