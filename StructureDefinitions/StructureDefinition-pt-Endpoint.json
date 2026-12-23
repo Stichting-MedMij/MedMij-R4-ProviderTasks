@@ -47,7 +47,7 @@
         "path": "Endpoint.extension",
         "sliceName": "clientId",
         "min": 0,
-        "max": "*",
+        "max": "1",
         "type": [
           {
             "code": "Extension",

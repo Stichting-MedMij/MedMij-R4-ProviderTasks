@@ -1,6 +1,6 @@
 ---
 topic: pt-Task-digitalActivity
-canonical: http://medmij.nl/fhir/SearchParameter/Task-digitalActivity
+canonical: http://medmij.nl/fhir/SearchParameter/Task-digital-activity
 ---
 
 # Search Parameter: Task-digitalActivity
